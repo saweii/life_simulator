@@ -10,6 +10,6 @@ class Fights:
         self.fighter.energy -= randint(1, 5)
         if self.fighter.is_alive():
             self.amount += 1
-            print(f'{self.fighter.name} победил. Количество выигранных боёв {self.amount}.')
+            print(f'{self.fighter.name} победил. Количество выигранных боёв {self.amount}. ')
         else:
             print(f"{self.fighter.name} мёртв.")

@@ -15,14 +15,14 @@ def main():
 
     eco.simulate_day()
 
-    choice = input('Хочешь ли ты отправить в бой своих животных? Да/Нет ')
+    choice = input('Хочешь ли ты отправить в бой своего животного? Да/Нет ')
     while choice.lower() != 'нет':
         select = input('Выбери кого хочешь отправить в бой: fox/rabbit ')
         if select.lower() == 'fox':
             fox_fighter.start_fight()
         elif select.lower() == 'rabbit':
             rabbit_fighter.start_fight()
-        choice = input('Хочешь ли ты отправить в бой своих животных? Да/Нет ')
+        choice = input('Хочешь ли ты отправить в бой своего животного? Да/Нет ')
 
 
 if __name__ == "__main__":
